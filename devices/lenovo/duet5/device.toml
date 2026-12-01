@@ -1,7 +1,0 @@
-devices/lenovo/duet5/device.toml	the device.toml block
-devices/lenovo/duet5/boot.toml	the boot.toml block
-devices/lenovo/duet5/INSTALL.md	the INSTALL.md block
-devices/lenovo/duet5/PORT.md	the PORT.md block
-config/sc7180.fragment	the config fragment
-docs/KERNEL-BRANCH.md	the kernel branch doc
-.github/workflows/bootimg.yml	the CI workflow
